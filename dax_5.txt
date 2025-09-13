@@ -1,0 +1,19 @@
+Maior_QTD_Ocorrencias =
+    MAX(ocorrencias[quantidade])
+ 
+Menor_QTD_Ocorrencias =
+    MIN(ocorrencias[quantidade])
+ 
+Maior_Tipo_Ocorrencias =
+VAR vMaior_QTD_Ocorrencias= [Maior_QTD_Ocorrencias]
+RETURN
+CALCULATE(
+    MAX(ocorrencias[ocorrencias]),
+    ocorrencias[quantidade] = vMaior_QTD_Ocorrencias)
+
+Menor_Tipo_Ocorrencias =
+VAR vMenor_QTD_Ocorrencias= [Menor_QTD_Ocorrencias]
+RETURN
+CALCULATE(
+    MIN(ocorrencias[ocorrencias]),
+    ocorrencias[quantidade] = vMenor_QTD_Ocorrencias)
